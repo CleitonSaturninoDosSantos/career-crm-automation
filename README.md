@@ -4,15 +4,20 @@
 
 [Cleiton Saturnino dos Santos](https://github.com/CleitonSaturninoDosSantos) · [Simulação interativa](https://cleitonsaturninodossantos.github.io/#crm) · [English](#english)
 
-## Como acompanhar uma candidatura que aparece em mais de um canal?
+## Como sei se já me candidatei a uma vaga?
 
-Criei o CRM de Carreira para organizar minha busca de emprego. Quando encontro uma vaga por e-mail e depois a vejo em outro canal, preciso saber se já me candidatei, qual currículo usei e o que ainda falta fazer.
+Criei este projeto em 2026 para a minha própria busca de emprego. Uma mesma vaga aparecia em mais de um canal. Além de evitar duplicidades, eu precisava saber qual currículo usar e em que ponto retomar cada processo.
 
-### Minha contribuição
+Aproveitei uma ideia que já conhecia de vendas. No CRM comercial, acompanho o próximo contato com cada cliente. No meu CRM de Carreira, acompanho a próxima ação de cada candidatura.
 
-Separei as oportunidades em três trilhas — Tecnologia, Administrativo e MarTech. Organizei os registros no Airtable e no Google Sheets, defini critérios de prioridade e incluí o Outlook no fluxo de comunicação.
+### Como organizei o trabalho
 
-### Como identifico vagas repetidas
+1. **Pesquisa e triagem.** Configurei buscas automatizadas e estruturei uma análise em 12 etapas com apoio de inteligência artificial. Separei as vagas em Tecnologia, Administrativo e MarTech para comparar os requisitos com o currículo correspondente.
+2. **Decisão.** Defini critérios de prioridade considerando experiência, formação, requisitos obrigatórios, localização e modalidade. Uso essa avaliação para ordenar minha busca. Ela não representa uma nota do recrutador.
+3. **Registro.** Organizei os dados no Airtable e no Google Sheets. No Airtable, separei o banco de vagas das candidaturas. Assim consigo guardar uma oportunidade antes de decidir se vou me candidatar.
+4. **Acompanhamento.** Reservei espaços para empresas, recrutadores, entrevistas, testes, propostas e retornos negativos. Incluí o Outlook no fluxo de comunicação e organizei um painel de acompanhamento.
+
+### Como evito contar duas vezes o mesmo envio
 
 ```mermaid
 flowchart TD
@@ -25,11 +30,13 @@ flowchart TD
  F -->|Sim| H[Registrar comprovante]
 ```
 
-Uso o portal e o identificador da vaga como chave. Quando recebo a mesma vaga por outro canal, preservo a nova origem no histórico. Se os identificadores forem diferentes, comparo empresa e título antes de decidir se os registros correspondem à mesma oportunidade.
+Uso o portal e o identificador da vaga como referência. Se uma vaga aparece com outro identificador, comparo empresa, cargo e link antes de juntar os registros. Duas vagas com o mesmo título podem ser de equipes diferentes.
 
-### Como eu validaria
+### Um exemplo do meu critério de conferência
 
-Na simulação, uso a vaga fictícia 1042. Se ela chegar por dois canais, espero encontrar um registro com duas origens. Se o portal pedir login, mantenho o envio pendente. Se receber o mesmo comprovante duas vezes, conto uma única candidatura.
+Na demonstração, a vaga fictícia 1042 chega por dois canais. Quero preservar as duas origens em uma única oportunidade. Se o portal pedir login, mantenho o envio pendente. Se o mesmo comprovante chegar duas vezes, contabilizo uma candidatura.
+
+Usei dados fictícios no portfólio para demonstrar essas regras sem expor minha base pessoal, contatos de recrutadores ou comprovantes.
 
 [Explorar três cenários com dados simulados](https://cleitonsaturninodossantos.github.io/#crm) · [Código da demonstração](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io/blob/main/index.html)
 
@@ -37,6 +44,6 @@ Na simulação, uso a vaga fictícia 1042. Se ela chegar por dois canais, espero
 
 **Career CRM · Personal project**
 
-I designed this workflow to track my job search across several channels. I record where each opening came from, separate pending applications from confirmed ones and count each receipt once. I use fictional records in the demo to keep my application history private.
+I adapted the sales pipeline I knew from my commercial work to manage my own job search. I organized openings and applications separately in Airtable, used Google Sheets and Outlook, and designed an AI-assisted review process for three career tracks. My demo shows how I distinguish duplicate listings, pending actions and confirmed submissions.
 
 [Try the interactive example](https://cleitonsaturninodossantos.github.io/?lang=en#crm) · [All five projects](https://github.com/CleitonSaturninoDosSantos) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
