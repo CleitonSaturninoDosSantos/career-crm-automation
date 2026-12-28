@@ -47,3 +47,10 @@ Usei dados fictícios no portfólio para demonstrar essas regras sem expor minha
 I adapted the sales pipeline I knew from my commercial work to manage my own job search. I organized openings and applications separately in Airtable, used Google Sheets and Outlook, and designed an AI-assisted review process for three career tracks. My demo shows how I distinguish duplicate listings, pending actions and confirmed submissions.
 
 [Try the interactive example](https://cleitonsaturninodossantos.github.io/?lang=en#crm) · [All five projects](https://github.com/CleitonSaturninoDosSantos) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
+
+## Documentação técnica
+
+- [Arquitetura lógica](docs/architecture.md) — entidades, deduplicação, ciclo de candidatura e privacidade.
+- [Plano de validação](docs/validation-plan.md) — idempotência, falsos positivos, pendências e evidências necessárias.
+
+**Maturidade:** projeto autoral com fluxo e regras documentados. Dados pessoais e integrações privadas permanecem fora do repositório.
