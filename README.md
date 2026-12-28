@@ -6,13 +6,13 @@
 
 ## Como acompanhar uma candidatura que aparece em mais de um canal?
 
-Criei este projeto para organizar minha própria busca de emprego. Uma vaga pode chegar por alerta e reaparecer em outro portal. Sem um histórico comum, eu poderia repetir a candidatura ou perder uma etapa pendente.
+Criei o CRM de Carreira para organizar minha busca de emprego. Quando encontro uma vaga por e-mail e depois a vejo em outro canal, preciso saber se já me candidatei, qual currículo usei e o que ainda falta fazer.
 
 ### Minha contribuição
 
-Estruturei um fluxo para classificar vagas pelas trilhas de Tecnologia, Administrativo e MarTech. Defini critérios de prioridade, controle de duplicidades e registro de evidências. Organizei os dados em Airtable e Google Sheets e incluí o Outlook no fluxo de comunicação.
+Separei as oportunidades em três trilhas — Tecnologia, Administrativo e MarTech. Organizei os registros no Airtable e no Google Sheets, defini critérios de prioridade e incluí o Outlook no fluxo de comunicação.
 
-### Como a solução funciona
+### Como identifico vagas repetidas
 
 ```mermaid
 flowchart TD
@@ -25,11 +25,11 @@ flowchart TD
  F -->|Sim| H[Registrar comprovante]
 ```
 
-Uso o portal e o identificador da vaga para reconhecer um registro. Se fontes diferentes não compartilham um identificador, título e empresa servem como pistas para revisão. Uma vaga parecida pode corresponder a outra equipe. Se o portal pedir login, a candidatura continua pendente.
+Uso o portal e o identificador da vaga como chave. Quando recebo a mesma vaga por outro canal, preservo a nova origem no histórico. Se os identificadores forem diferentes, comparo empresa e título antes de decidir se os registros correspondem à mesma oportunidade.
 
 ### Como eu validaria
 
-No exemplo, a vaga 1042 chega por dois canais. O resultado esperado é uma oportunidade com duas origens. Um pedido de login mantém o envio pendente. Repetir o mesmo comprovante deve resultar em apenas uma candidatura confirmada.
+Na simulação, uso a vaga fictícia 1042. Se ela chegar por dois canais, espero encontrar um registro com duas origens. Se o portal pedir login, mantenho o envio pendente. Se receber o mesmo comprovante duas vezes, conto uma única candidatura.
 
 [Explorar três cenários com dados simulados](https://cleitonsaturninodossantos.github.io/#crm) · [Código da demonstração](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io/blob/main/index.html)
 
@@ -37,6 +37,6 @@ No exemplo, a vaga 1042 chega por dois canais. O resultado esperado é uma oport
 
 **Career CRM · Personal project**
 
-I designed an application tracker for my own job search. It preserves sources, separates pending work from confirmed submissions and avoids counting the same receipt twice. The demo uses fictional records and does not access my private databases.
+I designed this workflow to track my job search across several channels. I record where each opening came from, separate pending applications from confirmed ones and count each receipt once. I use fictional records in the demo to keep my application history private.
 
 [Try the interactive example](https://cleitonsaturninodossantos.github.io/?lang=en#crm) · [All five projects](https://github.com/CleitonSaturninoDosSantos) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
