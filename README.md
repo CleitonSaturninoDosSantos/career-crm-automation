@@ -1,6 +1,6 @@
 # Meu CRM de Carreira
 
-[Minha simulação](https://cleitonsaturninodossantos.github.io/#crm) · [Meu projeto em Python e SQLite](job-intelligence-mcp/README.md) · [Meu perfil](https://github.com/CleitonSaturninoDosSantos) · [English](#english)
+[Minha simulação](https://cleitonsaturninodossantos.github.io/#crm) · [Meu perfil](https://github.com/CleitonSaturninoDosSantos) · [English](#english)
 
 Eu já usava CRM na área comercial para saber em que ponto retomar uma negociação. Quando comecei a procurar trabalho em mais de uma área, percebi que tinha uma dúvida parecida. **Eu tinha só salvado aquela vaga ou já havia enviado o currículo?**
 
@@ -41,10 +41,10 @@ Na [simulação do portfólio](https://cleitonsaturninodossantos.github.io/#crm)
 
 ## Onde dá para conferir meu trabalho
 
-Também preparei o [Job Intelligence MCP](job-intelligence-mcp/README.md), um protótipo local com Python e SQLite. Nele, experimentei a triagem com **dois perfis fictícios** e uma busca por URL. Meu CRM pessoal usa três trilhas. Mantive as duas versões independentes para poder mostrar o código sem expor currículos, contatos ou comprovantes.
+No [desenho do fluxo](docs/architecture.md), mostro como uma oportunidade passa da triagem para o acompanhamento. No [plano de validação](docs/validation-plan.md), registro os casos que uso para conferir as regras, incluindo vagas parecidas e comprovantes repetidos. Para preservar os dados das pessoas envolvidas, usei exemplos fictícios na demonstração e mantive meus currículos, contatos e comprovantes em ambiente privado.
 
-[Arquitetura do meu CRM](docs/architecture.md) · [Plano de validação](docs/validation-plan.md) · [Código da simulação no navegador](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io/blob/main/index.html) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
+[Código da simulação no navegador](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io/blob/main/index.html) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
 
 ## English
 
-I adapted the sales pipeline I used at work to manage my own job search. I keep openings and applications in separate Airtable tables and use Google Sheets and Outlook for follow-up. In [my browser demo](https://cleitonsaturninodossantos.github.io/?lang=en#crm), I explain duplicate listings, pending actions and confirmed submissions. I also published a separate Python and SQLite prototype with fictional profiles.
+I adapted the sales pipeline I used at work to manage my own job search. I keep openings and applications in separate Airtable tables and use Google Sheets and Outlook for follow-up. In [my browser demo](https://cleitonsaturninodossantos.github.io/?lang=en#crm), I explain duplicate listings, pending actions and confirmed submissions.
