@@ -1,56 +1,50 @@
-# CRM de Carreira
+# Meu CRM de Carreira
 
-**Projeto autoral · Automação e gestão de dados**
+[Minha simulação](https://cleitonsaturninodossantos.github.io/#crm) · [Meu projeto em Python e SQLite](job-intelligence-mcp/README.md) · [Meu perfil](https://github.com/CleitonSaturninoDosSantos) · [English](#english)
 
-[Cleiton Saturnino dos Santos](https://github.com/CleitonSaturninoDosSantos) · [Simulação interativa](https://cleitonsaturninodossantos.github.io/#crm) · [English](#english)
+Eu já usava CRM na área comercial para saber em que ponto retomar uma negociação. Quando comecei a procurar trabalho em mais de uma área, percebi que tinha uma dúvida parecida. **Eu tinha só salvado aquela vaga ou já havia enviado o currículo?**
 
-## Como sei se já me candidatei a uma vaga?
+Em 2026, montei um CRM para minha própria busca. No Airtable, separei **oportunidades** de **candidaturas**. Consigo guardar uma vaga, comparar os requisitos e decidir se vale a pena me candidatar sem aumentar a contagem de envios.
 
-Criei este projeto em 2026 para a minha própria busca de emprego. Uma mesma vaga aparecia em mais de um canal. Além de evitar duplicidades, eu precisava saber qual currículo usar e em que ponto retomar cada processo.
+## O que organizei e por quê
 
-Aproveitei uma ideia que já conhecia de vendas. No CRM comercial, acompanho o próximo contato com cada cliente. No meu CRM de Carreira, acompanho a próxima ação de cada candidatura.
+1. Configurei buscas automatizadas e estruturei uma triagem em 12 etapas com apoio de IA. Separei as oportunidades em Tecnologia, Administrativo e MarTech.
+2. Coloquei o campo de currículo recomendado ao lado do cargo. Para priorizar as vagas, comparo experiência, formação, requisitos obrigatórios, localização e modalidade. A pontuação serve para organizar minha agenda.
+3. Usei Airtable e Google Sheets para acompanhar as vagas, os processos e a próxima ação. Incluí empresas, recrutadores, entrevistas, testes, propostas e retornos. Organizei o acompanhamento das comunicações pelo Outlook.
+4. Passei a tratar o comprovante de envio separadamente. Se o portal pedir login e eu parar ali, deixo uma pendência.
 
-### Como organizei o trabalho
+Na captura que guardei do Airtable em dezembro de 2026, contei **51 registros no banco de vagas**. Essa é uma fotografia da minha lista de oportunidades naquele momento. Para contar os envios, consulto a tabela de candidaturas.
 
-1. **Pesquisa e triagem.** Configurei buscas automatizadas e estruturei uma análise em 12 etapas com apoio de inteligência artificial. Separei as vagas em Tecnologia, Administrativo e MarTech para comparar os requisitos com o currículo correspondente.
-2. **Decisão.** Defini critérios de prioridade considerando experiência, formação, requisitos obrigatórios, localização e modalidade. Uso essa avaliação para ordenar minha busca. Ela não representa uma nota do recrutador.
-3. **Registro.** Organizei os dados no Airtable e no Google Sheets. No Airtable, separei o banco de vagas das candidaturas. Assim consigo guardar uma oportunidade antes de decidir se vou me candidatar.
-4. **Acompanhamento.** Reservei espaços para empresas, recrutadores, entrevistas, testes, propostas e retornos negativos. Incluí o Outlook no fluxo de comunicação e organizei um painel de acompanhamento.
+## Como lido com uma vaga que aparece duas vezes
 
-### Como evito contar duas vezes o mesmo envio
-
-```mermaid
+~~~mermaid
 flowchart TD
- A[Oportunidade] --> B{Portal e ID conhecidos?}
- B -->|Sim| C[Atualizar histórico]
- B -->|Não| D[Revisar e classificar]
- D --> E[Registrar candidatura]
- E --> F{Há confirmação?}
- F -->|Não| G[Manter pendente]
- F -->|Sim| H[Registrar comprovante]
-```
+ A[Vaga encontrada] --> B{Mesmo portal e ID?}
+ B -->|Sim| C[Acrescento a origem ao histórico]
+ B -->|Não| D[Confiro empresa, cargo e endereço]
+ D --> E{Já conheço a vaga?}
+ E -->|Sim| C
+ E -->|Não| F[Crio uma oportunidade]
+ C --> G[Decido se vou me candidatar]
+ F --> G
+~~~
 
-Uso o portal e o identificador da vaga como referência. Se uma vaga aparece com outro identificador, comparo empresa, cargo e link antes de juntar os registros. Duas vagas com o mesmo título podem ser de equipes diferentes.
+Se uma empresa anuncia duas vagas de suporte com o mesmo título, posso estar olhando para equipes diferentes. Por isso, quando o identificador muda, confiro a página antes de juntar os registros.
 
-### Um exemplo do meu critério de conferência
+Na [simulação do portfólio](https://cleitonsaturninodossantos.github.io/#crm), mostro três decisões com dados fictícios.
 
-Na demonstração, a vaga fictícia 1042 chega por dois canais. Quero preservar as duas origens em uma única oportunidade. Se o portal pedir login, mantenho o envio pendente. Se o mesmo comprovante chegar duas vezes, contabilizo uma candidatura.
+| O que recebo | O que faço |
+| --- | --- |
+| A vaga 1042 por dois canais | Preservo as duas origens na mesma oportunidade. |
+| Uma solicitação de login | Mantenho a próxima ação em aberto. |
+| O comprovante DEMO-8 repetido | Conto um único envio confirmado. |
 
-Usei dados fictícios no portfólio para demonstrar essas regras sem expor minha base pessoal, contatos de recrutadores ou comprovantes.
+## Onde dá para conferir meu trabalho
 
-[Explorar três cenários com dados simulados](https://cleitonsaturninodossantos.github.io/#crm) · [Código da demonstração](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io/blob/main/index.html)
+Também preparei o [Job Intelligence MCP](job-intelligence-mcp/README.md), um protótipo local com Python e SQLite. Nele, experimentei a triagem com **dois perfis fictícios** e uma busca por URL. Meu CRM pessoal usa três trilhas. Mantive as duas versões independentes para poder mostrar o código sem expor currículos, contatos ou comprovantes.
+
+[Arquitetura do meu CRM](docs/architecture.md) · [Plano de validação](docs/validation-plan.md) · [Código da simulação no navegador](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io/blob/main/index.html) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
 
 ## English
 
-**Career CRM · Personal project**
-
-I adapted the sales pipeline I knew from my commercial work to manage my own job search. I organized openings and applications separately in Airtable, used Google Sheets and Outlook, and designed an AI-assisted review process for three career tracks. My demo shows how I distinguish duplicate listings, pending actions and confirmed submissions.
-
-[Try the interactive example](https://cleitonsaturninodossantos.github.io/?lang=en#crm) · [All five projects](https://github.com/CleitonSaturninoDosSantos) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
-
-## Documentação técnica
-
-- [Arquitetura lógica](docs/architecture.md) — entidades, deduplicação, ciclo de candidatura e privacidade.
-- [Plano de validação](docs/validation-plan.md) — idempotência, falsos positivos, pendências e evidências necessárias.
-
-**Maturidade:** projeto autoral com fluxo e regras documentados. Dados pessoais e integrações privadas permanecem fora do repositório.
+I adapted the sales pipeline I used at work to manage my own job search. I keep openings and applications in separate Airtable tables and use Google Sheets and Outlook for follow-up. In [my browser demo](https://cleitonsaturninodossantos.github.io/?lang=en#crm), I explain duplicate listings, pending actions and confirmed submissions. I also published a separate Python and SQLite prototype with fictional profiles.
