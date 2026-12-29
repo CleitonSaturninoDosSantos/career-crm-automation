@@ -1,4 +1,7 @@
+[![CRM de Carreira · Cleiton Saturnino](capa.svg)](https://cleitonsaturninodossantos.github.io/#crm)
+
 # Meu CRM de Carreira
+
 
 [Minha simulação](https://cleitonsaturninodossantos.github.io/#crm) · [Meu perfil](https://github.com/CleitonSaturninoDosSantos) · [English](#english)
 
@@ -48,3 +51,7 @@ No [desenho do fluxo](docs/architecture.md), mostro como uma oportunidade passa 
 ## English
 
 I adapted the sales pipeline I used at work to manage my own job search. I keep openings and applications in separate Airtable tables and use Google Sheets and Outlook for follow-up. In [my browser demo](https://cleitonsaturninodossantos.github.io/?lang=en#crm), I explain duplicate listings, pending actions and confirmed submissions.
+
+---
+
+[← Portal de matrículas na AWS](https://github.com/CleitonSaturninoDosSantos/aws-enrollment-platform) · [Meu perfil](https://github.com/CleitonSaturninoDosSantos) · [INPLANTA AI SDR →](https://github.com/CleitonSaturninoDosSantos/inplanta-ai-sdr)
