@@ -36,11 +36,15 @@ Se uma empresa anuncia duas vagas de suporte com o mesmo título, posso estar ol
 
 Na [simulação do portfólio](https://cleitonsaturninodossantos.github.io/#crm), mostro três decisões com dados fictícios.
 
-| O que recebo | O que faço |
-| --- | --- |
-| A vaga 1042 por dois canais | Preservo as duas origens na mesma oportunidade. |
-| Uma solicitação de login | Mantenho a próxima ação em aberto. |
-| O comprovante DEMO-8 repetido | Conto um único envio confirmado. |
+Acompanhe a mesma vaga fictícia do portal A, ID 1042. As duas últimas colunas mostram os totais acumulados.
+
+| Evento | Decisão | Vagas únicas | Envios confirmados |
+| --- | --- | ---: | ---: |
+| Alerta com a vaga 1042 | Crio a oportunidade. | 1 | 0 |
+| Newsletter com a mesma vaga | Registro o segundo canal na ficha existente. | 1 | 0 |
+| Portal pede login | Salvo o link para retomar a inscrição. | 1 | 0 |
+| Recebo o protocolo DEMO-8 | Confirmo a candidatura. | 1 | 1 |
+| Recebo DEMO-8 novamente | Preservo a confirmação original. | 1 | 1 |
 
 ## Onde dá para conferir meu trabalho
 
